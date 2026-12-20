@@ -40,3 +40,6 @@ langchain_chroma
 pinecone
 langchain_pinecone
 langchain_qdrant
+pydantic
+python-dotenv
+faiss-cpu
